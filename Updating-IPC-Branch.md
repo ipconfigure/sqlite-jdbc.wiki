@@ -7,4 +7,4 @@
     * Remove all `synchronized` keywords in NativeDB.java
 6. `git cherry-pick --continue`
 7. `git push` 
-8. Tag branch with "<version>-ipc"
+8. Tag branch with `<version>-ipc`
