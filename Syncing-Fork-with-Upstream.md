@@ -1,4 +1,4 @@
-## Syncing Fork with Upstream:
+## Steps to sync fork with upstream:
 1. `git remote add upstream https://github.com/xerial/sqlite-jdbc.git`
 2. `git fetch upstream`
 3. `git checkout master`
