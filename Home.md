@@ -2,7 +2,7 @@
 
 ### Why does this repo exist?
 * Removal of `synchronized` key word yields faster performance for requests
-    *semi-scientific statement
+    * semi-scientific statement
 * Results of performance testing with the original plugin and the forked version:
     * 10 threads, 100 concurrent requests
 
