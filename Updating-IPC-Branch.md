@@ -1,10 +1,10 @@
 ## Updating IPC Branch
-* Ensure master is [synced with latest upstream](https://github.com/ipconfigure/sqlite-jdbc/wiki/Syncing-Fork-with-Upstream)
-* `git checkout master`
-* `git checkout -b <version>-ipc <version>`
-* `git cherry-pick a784e7817258e51eb677318db6da4d14cd531bea`
-* Resolve merge conflicts and add the changes
+1. Ensure master is [synced with latest upstream](https://github.com/ipconfigure/sqlite-jdbc/wiki/Syncing-Fork-with-Upstream)
+2. `git checkout master`
+3. `git checkout -b <version>-ipc <version>`
+4. `git cherry-pick a784e7817258e51eb677318db6da4d14cd531bea`
+5.  Resolve merge conflicts and add the changes
     * Remove all `synchronized` keywords in NativeDB.java
-* `git cherry-pick --continue`
-* `git push` 
+6. `git cherry-pick --continue`
+7. `git push` 
 
