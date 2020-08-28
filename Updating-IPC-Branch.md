@@ -1,4 +1,4 @@
-## Updating IPC Branch
+## Steps to update IPC version:
 1. Ensure master is [synced with latest upstream](https://github.com/ipconfigure/sqlite-jdbc/wiki/Syncing-Fork-with-Upstream)
 2. `git checkout master`
 3. `git checkout -b <version>-ipc <version>`
