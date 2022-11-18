@@ -1,7 +1,7 @@
 ## Steps to update IPC version:
-1. Ensure master is [synced with latest upstream](https://github.com/ipconfigure/sqlite-jdbc/wiki/Syncing-Fork-with-Upstream)
-2. Create a new IPC Release branch off of the most recent xerial-sqlite release tag
+1. Create a new IPC Release branch off of the most recent xerial-sqlite release tag
 ```
+git fetch upstream
 git checkout 3.39.4.1
 git checkout -b 3.39.4.1-ipc
 ```
