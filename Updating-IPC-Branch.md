@@ -7,6 +7,6 @@ git checkout -b 3.39.4.1-ipc
 ```
 3. cherry-pick commit
 ```
-git cherry-pick 2d57a1e35c631860704cfab4dc291cc3438032bf
+git cherry-pick c810a937c9dd98568fc7a3c7a2fcc4053f1d2d7d
 ```
 4.  Update the version number in the `pom.xml` file.
